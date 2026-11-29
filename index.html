@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCPAL.LK (Private) Limited | Super Computer Shop, CCTV, Networking &amp; Repair Center — Tangalle &amp; Ambalantota</title>
+  <meta name="description" content="PCPAL.LK (Private) Limited — Tangalle & Ambalantota's premier online computer market & certified repair center for Laptops, Desktops, Computer Parts, CCTV Security Systems & Network Systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-items">
+        <span class="top-bar-pill"><span class="pulse-dot"></span> Tangalle &amp; Ambalantota Showrooms Open</span>
+        <span>Free Local Pickup • Island-Wide Insured Courier</span>
+        <span>Certified Laptop / Desktop / CCTV / Network Repair Lab</span>
+      </div>
+      <div class="top-bar-items">
+        <a href="#track-repair">Track Repair Ticket</a>
+        <a href="#branches">Branch Hotlines</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main">
+        <a href="#top" class="logo-wrap" aria-label="PCPAL.LK Home">
+          <div class="logo-mark">PC</div>
+          <div class="logo-text">
+            <strong>PCPAL.LK <small style="font-weight:500;font-size:0.75rem;color:var(--text-secondary);">(Private) Limited</small></strong>
+            <span>Tangalle • Ambalantota</span>
+          </div>
+        </a>
+
+        <form class="header-search" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="Search laptops, RTX GPU, Hikvision CCTV, Wi-Fi 6, SSD..." aria-label="Search products" />
+          <button type="submit" aria-label="Search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="themeToggleBtn" title="Toggle Dark / Light Theme">
+            <span id="themeIcon">☀️</span>
+            <span class="hide-sm">Theme</span>
+          </button>
+          <button type="button" class="icon-btn" id="openWishlistBtn" title="Saved Items">
+            <span>♡</span>
+            <span class="badge-count" id="wishlistCount">0</span>
+          </button>
+          <button type="button" class="icon-btn cart-btn" id="openCartBtn">
+            <span>🛒 Cart</span>
+            <span class="badge-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="nav-strip" aria-label="Primary navigation">
+        <div class="nav-links">
+          <a href="#catalog" class="nav-link active" data-cat-jump="all">Online Market</a>
+          <a href="#catalog" class="nav-link" data-cat-jump="laptops">Laptops</a>
+          <a href="#catalog" class="nav-link" data-cat-jump="desktops">Desktops &amp; POS</a>
+          <a href="#catalog" class="nav-link" data-cat-jump="parts">Computer Parts</a>
+          <a href="#catalog" class="nav-link" data-cat-jump="cctv">CCTV Security</a>
+          <a href="#catalog" class="nav-link" data-cat-jump="network">Network Systems</a>
+          <a href="#studio" class="nav-link">PC Builder &amp; CCTV Estimator</a>
+          <a href="#repair-center" class="nav-link">Repair Center</a>
+          <a href="#branches" class="nav-link">Tangalle &amp; Ambalantota</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span>⚡</span>
+            <span>PCPAL.LK (Private) Limited • Southern Province IT Flagship</span>
+          </div>
+          <h1>
+            Super Computer Shop &amp; <span class="gradient-text">Certified Repair Center</span>
+          </h1>
+          <p class="hero-sub">
+            Shop genuine <strong>Laptops, Custom Desktops, Computer Parts, 4K CCTV Kits &amp; Enterprise Network Systems</strong> online — backed by our expert hardware &amp; chip-level repair labs in <strong>Tangalle</strong> and <strong>Ambalantota</strong>.
+          </p>
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn btn-primary">Explore Online Market</a>
+            <a href="#repair-center" class="btn btn-outline">Book / Track Repair</a>
+            <a href="#studio" class="btn btn-ghost">CCTV &amp; PC Quote Builder</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <strong>2 Branches</strong>
+              <span>Tangalle &amp; Ambalantota Showrooms</span>
+            </div>
+            <div class="stat-card">
+              <strong>4 Repair Labs</strong>
+              <span>Laptop, Desktop, CCTV &amp; Network</span>
+            </div>
+            <div class="stat-card">
+              <strong>100% Genuine</strong>
+              <span>Agent Warranty + Local Tech Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="assets/images/hero-showroom.jpg" alt="PCPAL.LK showroom featuring gaming laptop, custom desktop tower, CCTV security camera, and Wi-Fi router" />
+            <div class="hero-float-bar">
+              <div>
+                <small>Tangalle Main Lab</small>
+                <strong>Open Today • Same-Day Pickup</strong>
+              </div>
+              <div>
+                <small>Ambalantota Hub</small>
+                <strong>CCTV &amp; Network Dispatch</strong>
+              </div>
+              <div>
+                <small>Instant Quote</small>
+                <strong>WhatsApp &amp; Printable Invoice</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Showcase -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">5 Core Divisions</span>
+            <h2>Browse by Hardware &amp; Solution</h2>
+          </div>
+          <p class="section-desc">Select any department below to filter live inventory across our Tangalle and Ambalantota branches.</p>
+        </div>
+        <div class="category-grid" id="categoryTiles"></div>
+      </div>
+    </section>
+
+    <!-- Online Market Catalog -->
+    <section class="section section-alt" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Live Online Market</span>
+            <h2>Featured Hardware, CCTV &amp; Networking</h2>
+          </div>
+          <p class="section-desc">All prices in Sri Lankan Rupees (LKR). Add items to your cart to checkout online, reserve for branch pickup, or print an official quotation.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="categoryPills"></div>
+          <div class="filter-controls">
+            <select class="select-input" id="branchFilter" aria-label="Filter by branch">
+              <option value="all">All Branches (Tangalle &amp; Ambalantota)</option>
+              <option value="Tangalle">In Stock: Tangalle</option>
+              <option value="Ambalantota">In Stock: Ambalantota</option>
+            </select>
+            <select class="select-input" id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A – Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="catalogStatus" style="margin-bottom:14px;font-size:0.86rem;color:var(--text-secondary);"></div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Studio: Custom PC Builder & CCTV Package Estimator -->
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Smart Configurators</span>
+            <h2>Build Your Custom PC or CCTV Package</h2>
+          </div>
+          <div class="studio-tabs" role="tablist">
+            <button type="button" class="studio-tab active" data-studio="pc">🖥️ Custom PC Builder</button>
+            <button type="button" class="studio-tab" data-studio="cctv">📹 CCTV System Estimator</button>
+          </div>
+        </div>
+
+        <!-- PC Builder View -->
+        <div class="studio-grid" id="pcBuilderPanel">
+          <div class="panel-card">
+            <h3 style="margin-bottom:6px;">Select Your Components</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:18px;">Live socket, DDR memory type, and PSU wattage verification by PCPAL.LK engineers.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="pcCpu">Processor (CPU)</label>
+                <select id="pcCpu" class="select-input"></select>
+              </div>
+              <div class="field">
+                <label for="pcMobo">Motherboard</label>
+                <select id="pcMobo" class="select-input"></select>
+              </div>
+              <div class="field">
+                <label for="pcRam">Memory (RAM)</label>
+                <select id="pcRam" class="select-input"></select>
+              </div>
+              <div class="field">
+                <label for="pcSsd">NVMe SSD Storage</label>
+                <select id="pcSsd" class="select-input"></select>
+              </div>
+              <div class="field">
+                <label for="pcGpu">Graphics Card (GPU)</label>
+                <select id="pcGpu" class="select-input"></select>
+              </div>
+              <div class="field">
+                <label for="pcPsu">Power Supply (PSU)</label>
+                <select id="pcPsu" class="select-input"></select>
+              </div>
+              <div class="field full">
+                <label for="pcCase">PC Casing &amp; Airflow</label>
+                <select id="pcCase" class="select-input"></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3 style="margin-bottom:12px;">Build Summary</h3>
+            <div id="pcCompatBanner" class="compat-banner compat-ok">✓ All selected parts are compatible</div>
+            <ul class="summary-list" id="pcSummaryList"></ul>
+            <div class="total-box">
+              <small>Estimated Custom PC Total (Free Assembly &amp; Stress Test)</small>
+              <strong id="pcTotalPrice">Rs. 0</strong>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <button type="button" class="btn btn-primary" id="addPcBuildToCartBtn">Add Complete PC Build to Cart</button>
+              <button type="button" class="btn btn-outline" id="whatsappPcQuoteBtn">Send Build to WhatsApp</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CCTV Estimator View -->
+        <div class="studio-grid hidden" id="cctvEstimatorPanel">
+          <div class="panel-card">
+            <h3 style="margin-bottom:6px;">Configure Your CCTV Security Package</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:18px;">Instant estimate for homes, shops, hotels, and warehouses in Tangalle, Ambalantota &amp; Southern Province.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="cctvProperty">Property Type</label>
+                <select id="cctvProperty" class="select-input">
+                  <option value="Home / Residence">Home / Residence</option>
+                  <option value="Retail Shop / Pharmacy">Retail Shop / Pharmacy</option>
+                  <option value="Hotel / Beach Villa">Hotel / Beach Villa</option>
+                  <option value="Office / Warehouse">Office / Warehouse</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cctvCount">Number of Cameras</label>
+                <select id="cctvCount" class="select-input">
+                  <option value="2">2 Cameras (4CH Recorder)</option>
+                  <option value="4" selected>4 Cameras (4CH Recorder)</option>
+                  <option value="8">8 Cameras (8CH Recorder)</option>
+                  <option value="16">16 Cameras (16CH Recorder)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cctvTier">Camera Technology</label>
+                <select id="cctvTier" class="select-input">
+                  <option value="2mp">2MP Full HD Night Vision</option>
+                  <option value="5mp" selected>5MP ColorVu + Built-in Mic (24/7 Color)</option>
+                  <option value="4k">8MP (4K) Enterprise IP PoE Metal</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cctvHdd">Surveillance Storage (SkyHawk HDD)</label>
+                <select id="cctvHdd" class="select-input">
+                  <option value="1tb" selected>1TB Surveillance HDD (~10–15 Days)</option>
+                  <option value="2tb">2TB Surveillance HDD (~20–30 Days)</option>
+                  <option value="4tb">4TB Surveillance HDD (~45+ Days)</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="cctvInstall">Installation &amp; Cabling Option</label>
+                <select id="cctvInstall" class="select-input">
+                  <option value="with-install" selected>Full Installation + Cabling + Phone App Setup (Tangalle / Ambalantota)</option>
+                  <option value="kit-only">Supply Equipment Kit Only (Self / Contractor Install)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3 style="margin-bottom:12px;">Package Breakdown</h3>
+            <div class="compat-banner compat-ok">✓ Includes Hik-Connect / DMSS Remote Mobile Setup</div>
+            <ul class="summary-list" id="cctvSummaryList"></ul>
+            <div class="total-box">
+              <small>Estimated Package Total (2 Years Warranty)</small>
+              <strong id="cctvTotalPrice">Rs. 0</strong>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <button type="button" class="btn btn-primary" id="addCctvPackageToCartBtn">Add CCTV Package to Cart</button>
+              <button type="button" class="btn btn-outline" id="whatsappCctvBtn">Request Free Site Survey via WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certified Repair Center -->
+    <section class="section section-alt" id="repair-center">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Certified Technical Labs</span>
+            <h2>Laptop / Desktop / CCTV / Network Repair Center</h2>
+          </div>
+          <p class="section-desc">Transparent diagnostics, original replacement parts, and real-time ticket tracking across our Tangalle and Ambalantota service centers.</p>
+        </div>
+
+        <div class="repair-pillars" id="repairPillarsGrid"></div>
+
+        <div class="repair-workspace" id="track-repair">
+          <!-- Repair Booking Form -->
+          <div class="panel-card">
+            <div class="lab-banner">
+              <img src="assets/images/repair-lab.svg" alt="PCPAL.LK electronics diagnostic and motherboard repair workbench" />
+              <div class="lab-banner-caption">
+                <strong>PCPAL.LK Precision Lab</strong> — ESD-Safe Chip-Level Repair &amp; Field Engineering
+              </div>
+            </div>
+            <h3 style="margin-bottom:6px;">Book a Repair or On-Site Technician</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:16px;">Submit your issue to receive an instant Repair Ticket ID and priority queue slot.</p>
+            <form id="repairBookingForm" class="form-grid">
+              <div class="field">
+                <label for="repName">Your Name *</label>
+                <input id="repName" class="text-input" required placeholder="e.g. Ruwan Jayasinghe" />
+              </div>
+              <div class="field">
+                <label for="repPhone">Phone / WhatsApp *</label>
+                <input id="repPhone" class="text-input" required placeholder="07X XXX XXXX" />
+              </div>
+              <div class="field">
+                <label for="repType">Service Category *</label>
+                <select id="repType" class="select-input">
+                  <option value="Laptop Repair">Laptop Repair</option>
+                  <option value="Desktop / Gaming PC Repair">Desktop / Gaming PC Repair</option>
+                  <option value="CCTV System Repair">CCTV System Repair (On-Site / Lab)</option>
+                  <option value="Network / Wi-Fi Repair">Network / Wi-Fi Repair</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="repBranch">Preferred Branch *</label>
+                <select id="repBranch" class="select-input">
+                  <option value="Tangalle">Tangalle Head Office Lab</option>
+                  <option value="Ambalantota">Ambalantota Branch Hub</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="repModel">Device Brand / Model *</label>
+                <input id="repModel" class="text-input" required placeholder="e.g. Dell Inspiron 15 / Hikvision 8CH" />
+              </div>
+              <div class="field">
+                <label for="repMode">Service Mode</label>
+                <select id="repMode" class="select-input">
+                  <option value="Branch Drop-Off">Branch Drop-Off</option>
+                  <option value="On-Site Visit (Home / Business)">On-Site Visit (Home / Business)</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="repIssue">Describe the Fault / Symptoms *</label>
+                <textarea id="repIssue" rows="3" class="textarea-input" required placeholder="e.g. Laptop not turning on, screen flickering, CCTV camera #3 offline, or router dropping Wi-Fi..."></textarea>
+              </div>
+              <div class="field full">
+                <button type="submit" class="btn btn-primary">Generate Repair Ticket ID</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Live Ticket Tracker -->
+          <div class="panel-card">
+            <h3 style="margin-bottom:6px;">Live Repair Ticket Tracker</h3>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:14px;">Enter your Ticket ID to view live bench status, technician notes, and estimated cost.</p>
+
+            <form id="ticketLookupForm" style="display:flex;gap:10px;margin-bottom:12px;">
+              <input id="ticketSearchInput" class="text-input" style="flex:1;text-transform:uppercase;" placeholder="Enter Ticket ID (e.g. PCP-REP-1042)" />
+              <button type="submit" class="btn btn-primary btn-sm">Track</button>
+            </form>
+
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;align-items:center;">
+              <span style="font-size:0.78rem;color:var(--text-muted);">Sample tickets:</span>
+              <button type="button" class="filter-pill demo-ticket-btn" data-ticket="PCP-REP-1042">PCP-REP-1042</button>
+              <button type="button" class="filter-pill demo-ticket-btn" data-ticket="PCP-REP-1089">PCP-REP-1089</button>
+              <button type="button" class="filter-pill demo-ticket-btn" data-ticket="PCP-REP-1104">PCP-REP-1104</button>
+            </div>
+
+            <div id="ticketResultContainer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Branches Section: Tangalle & Ambalantota -->
+    <section class="section" id="branches">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Visit Our Showrooms</span>
+            <h2>Tangalle &amp; Ambalantota Branches</h2>
+          </div>
+          <p class="section-desc">Walk in for live hardware demos, express repair drop-offs, free SSD/RAM installation checks, or schedule an on-site CCTV &amp; network team.</p>
+        </div>
+        <div class="branches-grid" id="branchesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo-wrap" style="margin-bottom:12px;">
+            <div class="logo-mark">PC</div>
+            <div class="logo-text">
+              <strong style="color:#fff;">PCPAL.LK (Private) Limited</strong>
+              <span>Tangalle • Ambalantota</span>
+            </div>
+          </div>
+          <p style="font-size:0.86rem;color:#94a3b8;max-width:36ch;">
+            Southern Sri Lanka's trusted destination for Laptops, Custom Desktops, Computer Parts, CCTV Security, Enterprise Networking &amp; Certified Hardware Repair.
+          </p>
+        </div>
+
+        <div>
+          <h4>Online Market</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog" data-cat-jump="laptops">Laptops &amp; Notebooks</a></li>
+            <li><a href="#catalog" data-cat-jump="desktops">Desktops &amp; POS</a></li>
+            <li><a href="#catalog" data-cat-jump="parts">Computer Parts &amp; Monitors</a></li>
+            <li><a href="#catalog" data-cat-jump="cctv">CCTV &amp; Security Kits</a></li>
+            <li><a href="#catalog" data-cat-jump="network">Wi-Fi &amp; Network Systems</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Repair &amp; Services</h4>
+          <ul class="footer-links">
+            <li><a href="#repair-center">Laptop Motherboard Lab</a></li>
+            <li><a href="#repair-center">Desktop &amp; Gaming PC Service</a></li>
+            <li><a href="#repair-center">CCTV Faults &amp; App Setup</a></li>
+            <li><a href="#repair-center">Structured Cat6 &amp; Wi-Fi</a></li>
+            <li><a href="#track-repair">Track Repair Status</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Branches &amp; Support</h4>
+          <ul class="footer-links">
+            <li><a href="#branches">Tangalle Head Showroom</a></li>
+            <li><a href="#branches">Ambalantota Security Hub</a></li>
+            <li><a href="#studio">Custom PC Configurator</a></li>
+            <li><a href="#studio">CCTV System Estimator</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="yearNow"></span> PCPAL.LK (Private) Limited. All rights reserved.</span>
+        <span>Tangalle &amp; Ambalantota, Southern Province, Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Slide-over Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3>Your Shopping Cart</h3>
+      <button type="button" class="icon-btn" id="closeCartBtn">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer">
+      <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.88rem;color:var(--text-secondary);">
+        <span>Items Subtotal</span>
+        <strong id="cartSubtotal">Rs. 0</strong>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-size:0.82rem;color:var(--text-muted);">
+        <span>Branch Pickup (Tangalle / Ambalantota)</span>
+        <span style="color:var(--accent-emerald);font-weight:600;">FREE</span>
+      </div>
+      <div style="display:grid;gap:8px;">
+        <button type="button" class="btn btn-primary" id="openCheckoutBtn">Proceed to Checkout</button>
+        <button type="button" class="btn btn-outline btn-sm" id="printQuoteBtn">Print / Save Quotation</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View / Checkout / Wishlist / Invoice Modal -->
+  <div class="modal" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;" class="no-print">
+      <h3 id="modalTitle">Details</h3>
+      <button type="button" class="icon-btn" id="closeModalBtn">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
